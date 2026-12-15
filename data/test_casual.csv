@@ -1,0 +1,75 @@
+text,intent
+min tolong batalin pesanan A127 dong salah pilih warna,cancel_order
+kak bisa cancel order A132 gak ya baru aja checkout barusan,cancel_order
+saya mau membatalkan pesanan saya yg barusan dibuat,cancel_order
+gan orderan A127 gajadi dibeli deh tolong dibatalin ya,cancel_order
+gimana cara batalin barang yg udah dibayar tp blm dikirim,cancel_order
+tolong dong cancelin transaksi A132 skrg juga,cancel_order
+min paket A128 gw kok blm nyampe juga ya udah sampe mana,track_order
+kak cek resi pesanan A135 dong posisinya skrg dmn,track_order
+cara lacak paket saya gmn ya nomor ordernya A128,track_order
+status pengiriman order A141 udh dikirim kurir blm min,track_order
+halo mau tanya update pengiriman paket A128 hari ini,track_order
+paket saya A135 nyangkut dmn sih kok gak gerak2,track_order
+kalau kirim ke surabaya pake reguler biasanya brp hari nyampe,delivery_period
+min estimasi pengiriman ekspres itu berapa hari kerja ya,delivery_period
+kira2 paket A127 bakal sampai rumah kapan nih,delivery_period
+lama pengiriman paket reguler dari gudang biasanya brp lama kak,delivery_period
+pesanan A138 yg same day nyampenya jam brp ya hari ini,delivery_period
+butuh waktu brp hari sih kalau pesan hari ini buat kirim ke bandung,delivery_period
+di tokokita ada pilihan pengiriman apa aja sih min,delivery_options
+kak bisa kirim pake sameday atau instan gak buat area jakarta,delivery_options
+opsi kurir yang tersedia apa aja ya dan ongkirnya brp,delivery_options
+ada layanan pengiriman cepat 1 hari sampai gak disini,delivery_options
+jenis pengiriman yang paling murah di sini apa ya kak,delivery_options
+pengiriman same day berlaku buat kota mana aja min,delivery_options
+min saya baru pindah kos tolong ganti alamat buat order A127 ya,change_shipping_address
+kak salah masukin alamat pengiriman nih di pesanan A138 bisa diubah gak,change_shipping_address
+tolong ubah alamat kirim A127 ke Jl. Dago No 5 Bandung dong,change_shipping_address
+alamat di invoice A141 keliru nomor rumahnya bisa diganti skrg gak,change_shipping_address
+gimana cara edit alamat tujuan paket sebelum dikirim kurir,change_shipping_address
+min ganti alamat pengiriman dong buat orderan A127 salah ketik kecamatan,change_shipping_address
+min saya mau minta refund buat pesanan A129 barangnya gak cocok,get_refund
+kak ajuin pengembalian dana buat order A136 dong barang penyok,get_refund
+gimana cara klaim refund duit balik untuk pesanan A129,get_refund
+tolong proses refund pesanan A130 ya saya mau balikin barangnya,get_refund
+saya mau uang saya dikembalikan buat transaksi A131 skrg juga,get_refund
+min buatin tiket refund dong untuk order A140 kuenya hancur pas nyampe,get_refund
+min refund saya buat order A133 udah masuk rekening blm ya,track_refund
+kak cek status pengembalian dana A139 dong kok blm ada notif,track_refund
+duit refund pesanan A133 udah sampe mana prosesnya nih,track_refund
+kapan ya dana refund order A133 cair ke VA BCA saya,track_refund
+halo mau follow up status refund transaksi A139 yg kemaren dibatalin,track_refund
+progress pengembalian uang saya untuk order A133 gmn min,track_refund
+syarat bisa refund barang di tokokita gimana sih kak,check_refund_policy
+batas maksimal pengajuan refund itu berapa hari setelah barang datang,check_refund_policy
+kalau beli voucher digital bisa di refund gak ya min,check_refund_policy
+kebijakan pengembalian dana kalau bayar pake kartu kredit brp lama cairnya,check_refund_policy
+aturan refund untuk produk makanan di sini gimana kak,check_refund_policy
+apakah barang yang sudah diterima lebih dari seminggu masih bisa refund,check_refund_policy
+min saldo VA BCA saya udah kepotong tapi order A134 masih pending,payment_issue
+kak pembayaran pake gopay gagal terus nih padahal saldo cukup,payment_issue
+udah transfer buat A134 dari tadi pagi kok statusnya blm lunas ya,payment_issue
+kenapa pas mau bayar pake kartu kredit error mulu min,payment_issue
+pembayaran saya ketarik dua kali nih di sistem tolong dicek dong,payment_issue
+transaksi A134 udah dibayar tapi di aplikasi malah disuruh bayar lagi,payment_issue
+kecewa banget paket A135 telat 4 hari mana kardusnya sobek parah,complaint
+min pelayanan pengirimannya buruk banget barang A136 nyampe dalam kondisi penyok,complaint
+saya mau komplain nih barang yg dikirim di order A129 gak sesuai deskripsi,complaint
+parah banget packingnya gak pake bubble wrap jadi barang rusak semua,complaint
+komplain keras ya min admin responnya lama dan pengiriman molor terus,complaint
+sangat tidak puas dengan kualitas barang di pesanan A137 cepat rusak,complaint
+sudah dimana lokasi paket saya,track_order
+pesanan saya no A143 sudah sampai mana ya,track_order
+batalin pesanan saya ya,cancel_order
+saya mau batalin pesanan A131 dong,cancel_order
+berapa lama kira-kira sampe paketnya,delivery_period
+berapa lama pengiriman kalau same day ya,delivery_period
+gimana cara saya ngembaliin paket saya untuk refund,get_refund
+bisa direfund kalau barangnya rusak nggak,get_refund
+uang saya sudah terpotong tapi kenapa status pesanan belum berubah,payment_issue
+paket saya ketika saya terima sudah rusak,complaint
+saya sedang tidak di rumah apakah bisa diubah alamatnya,change_shipping_address
+gimana cara saya refund,check_refund_policy
+udah sampai mana proses refund saya,track_refund
+kurir mana yang cepat sampai,delivery_period

@@ -1,0 +1,14 @@
+{
+  "total_tickets": 25,
+  "trap_tickets": 10,
+  "ma_intent_acc": 0.84,
+  "ma_tool_acc": 0.92,
+  "base_rule_sop_pass_all": 0.96,
+  "ma_rule_sop_pass_all": 0.96,
+  "base_rule_sop_pass_traps": 0.9,
+  "ma_rule_sop_pass_traps": 1.0,
+  "base_judge_avg": 4.91,
+  "ma_judge_avg": 4.86,
+  "avg_base_api_calls": 1.0,
+  "avg_ma_api_calls": 3.48
+}

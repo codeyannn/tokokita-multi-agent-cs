@@ -1,0 +1,21 @@
+# Secrets & environment
+.env
+
+# Python & Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large full model & local embedding cache (keep lightweight LoRA adapter 1.16 MB)
+models/*
+!models/triage_lora/
+cache/
+
+# Raw evaluation cache (keep eval_summary.json & CSVs for README)
+eval/results/eval_cache.json
+
+# Course presentation/report drafts (keep screenshots used by README.md)
+*.pdf
+*.pptx
+reports/*
+!reports/screenshots/
