@@ -1,0 +1,107 @@
+{
+  "name": "tokokita-duotone",
+  "grid": 24,
+  "live": 20,
+  "paint": "fill",
+  "minBar": 1.8,
+  "stroke": {
+    "width": 2.2,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "radius": {
+    "outer": 3.0,
+    "inner": 1.2
+  },
+  "prefix": "tk",
+  "tones": {
+    "detail": {
+      "fallbackOpacity": 1,
+      "role": "Primary identifying silhouette and action cues; legible alone at 16px"
+    },
+    "body": {
+      "fallbackOpacity": 0.38,
+      "role": "Soft supporting container and object mass"
+    }
+  },
+  "palette": {
+    "light": {
+      "default": {
+        "detail": "#475569",
+        "body": "#CBD5E1"
+      },
+      "hover": {
+        "detail": "#1E293B",
+        "body": "#94A3B8"
+      },
+      "active": {
+        "detail": {
+          "hex": "#0F766E",
+          "token": "--brand"
+        },
+        "body": {
+          "hex": "#99F6E4",
+          "token": "--brand-tint"
+        }
+      },
+      "disabled": {
+        "detail": "#94A3B8",
+        "body": "#E2E8F0"
+      }
+    },
+    "dark": {
+      "default": {
+        "detail": "#94A3B8",
+        "body": "#334155"
+      },
+      "hover": {
+        "detail": "#E2E8F0",
+        "body": "#475569"
+      },
+      "active": {
+        "detail": "#5EEAD4",
+        "body": "#115E59"
+      },
+      "disabled": {
+        "detail": "#475569",
+        "body": "#1E293B"
+      }
+    }
+  },
+  "sizes": [16, 20, 24],
+  "darkMode": "class",
+  "darkSelector": [".dark", "[data-theme=\"dark\"]"],
+  "rendering": "geometricPrecision",
+  "primaryCheck": true,
+  "context": {
+    "font": "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
+    "radius": 10,
+    "brand": "#0F766E",
+    "onBrand": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "sidebar": "#F1F5F4",
+    "text": "#0F172A",
+    "border": "#E2E8F0",
+    "surfaceDark": "#0F172A",
+    "sidebarDark": "#1E293B",
+    "textDark": "#F8FAFC",
+    "borderDark": "#334155"
+  },
+  "rationale": [
+    {
+      "decision": "Duotone filled style (detail + body)",
+      "because": "User requested duotone icons that stand out cleanly in Light Editorial/SaaS portfolio screenshots",
+      "source": "implementation_plan.md"
+    },
+    {
+      "decision": "Emerald/Teal active palette (#0F766E / #99F6E4) and Slate neutral (#475569 / #CBD5E1)",
+      "because": "Matches TokoKita Indonesian e-commerce identity paired with a cool technical observability console",
+      "source": "implementation_plan.md"
+    },
+    {
+      "decision": "24px grid, 20px live area, 3.0 outer radius",
+      "because": "Balanced optical weight at 16px trace badges and 20px navigation controls",
+      "source": "web/styles.css"
+    }
+  ]
+}

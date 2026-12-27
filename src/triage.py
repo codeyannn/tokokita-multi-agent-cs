@@ -111,9 +111,21 @@ class TriageAgent:
     def predict(self, text: str, allow_llm_fallback: bool = True) -> dict:
         """Return intent, confidence, source, and whether LLM API was called."""
         if self.has_local_model:
-            import torch
+            try:
+                import torch
 
-            self._load_local()
+                self._load_local()
+            except ImportError:
+                if not allow_llm_fallback:
+                    return {"intent": "out_of_scope", "confidence": 0.0, "source": "local_deps_missing", "api_calls": 0}
+                fb_intent, fb_conf, fb_src = classify_with_gemini(text)
+                return {
+                    "intent": fb_intent,
+                    "confidence": fb_conf,
+                    "source": f"{fb_src} (local_deps_missing)",
+                    "api_calls": 1,
+                }
+
             inputs = self._tokenizer(text, return_tensors="pt", truncation=True, max_length=128).to(self._device)
             with torch.no_grad():
                 logits = self._model(**inputs).logits

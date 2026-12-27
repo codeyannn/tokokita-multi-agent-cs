@@ -1,0 +1,173 @@
+{
+  "name": "@tokokita/icons",
+  "style": "tokokita-duotone",
+  "framework": "svg",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "tokokita-mark",
+      "label": "TokoKita Brand",
+      "group": "brand",
+      "tags": [
+        "shop",
+        "bag",
+        "brand",
+        "ecommerce"
+      ],
+      "component": "TokokitaMarkIcon"
+    },
+    {
+      "name": "chat-bubble",
+      "label": "Customer Chat",
+      "group": "navigation",
+      "tags": [
+        "chat",
+        "message",
+        "support"
+      ],
+      "component": "ChatBubbleIcon"
+    },
+    {
+      "name": "trace-radar",
+      "label": "Agent Trace",
+      "group": "navigation",
+      "tags": [
+        "trace",
+        "telemetry",
+        "activity",
+        "debug"
+      ],
+      "component": "TraceRadarIcon"
+    },
+    {
+      "name": "orders-box",
+      "label": "Live Orders",
+      "group": "navigation",
+      "tags": [
+        "package",
+        "order",
+        "box",
+        "database"
+      ],
+      "component": "OrdersBoxIcon"
+    },
+    {
+      "name": "refresh-reset",
+      "label": "Reset Session",
+      "group": "actions",
+      "tags": [
+        "reset",
+        "refresh",
+        "reload"
+      ],
+      "component": "RefreshResetIcon"
+    },
+    {
+      "name": "send-paper",
+      "label": "Send Message",
+      "group": "actions",
+      "tags": [
+        "send",
+        "submit",
+        "arrow"
+      ],
+      "component": "SendPaperIcon"
+    },
+    {
+      "name": "agent-triage",
+      "label": "Triage Agent",
+      "group": "agents",
+      "tags": [
+        "triage",
+        "classify",
+        "route",
+        "intent"
+      ],
+      "component": "AgentTriageIcon"
+    },
+    {
+      "name": "agent-policy",
+      "label": "Policy RAG Agent",
+      "group": "agents",
+      "tags": [
+        "policy",
+        "sop",
+        "rag",
+        "document"
+      ],
+      "component": "AgentPolicyIcon"
+    },
+    {
+      "name": "agent-writer",
+      "label": "Writer Agent",
+      "group": "agents",
+      "tags": [
+        "writer",
+        "compose",
+        "cot",
+        "reply"
+      ],
+      "component": "AgentWriterIcon"
+    },
+    {
+      "name": "agent-guard",
+      "label": "Guard Agent",
+      "group": "agents",
+      "tags": [
+        "guard",
+        "shield",
+        "audit",
+        "compliance"
+      ],
+      "component": "AgentGuardIcon"
+    },
+    {
+      "name": "shield-check",
+      "label": "Passed Audit",
+      "group": "status",
+      "tags": [
+        "success",
+        "ok",
+        "verified",
+        "pass"
+      ],
+      "component": "ShieldCheckIcon"
+    },
+    {
+      "name": "shield-alert",
+      "label": "Revised or Alert",
+      "group": "status",
+      "tags": [
+        "warning",
+        "trap",
+        "revised",
+        "alert"
+      ],
+      "component": "ShieldAlertIcon"
+    },
+    {
+      "name": "tool-wrench",
+      "label": "Tool Execution",
+      "group": "agents",
+      "tags": [
+        "tool",
+        "function",
+        "database",
+        "action"
+      ],
+      "component": "ToolWrenchIcon"
+    },
+    {
+      "name": "spark-ticket",
+      "label": "Preset Ticket",
+      "group": "actions",
+      "tags": [
+        "ticket",
+        "preset",
+        "demo",
+        "quick"
+      ],
+      "component": "SparkTicketIcon"
+    }
+  ]
+}

@@ -39,9 +39,9 @@ flowchart LR
 
 ## Preview Antarmuka
 
-| Skenario Normal — Ubah Alamat (`A127`) | Skenario Jebakan — Guard Revisi 1× (`A128`) |
+| Skenario Normal — Ubah Alamat (`A127`) | Skenario Jebakan SOP — Tolak Diskon & Ubah Alamat (`A128`) |
 | :---: | :---: |
-| ![Demo Normal A127](reports/screenshots/01_demo_normal_A127_overview.png) | ![Demo Trap A128](reports/screenshots/05_demo_trap_A128_guard_revision.png) |
+| ![Demo Normal A127](docs/tokokita-normal-a127.jpg) | ![Demo Trap A128](docs/tokokita-sop-trap-a128.jpg) |
 
 ---
 
